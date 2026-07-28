@@ -1,0 +1,4 @@
+TEXT RECOGNITION DEMO
+Name: Priyansh Jain
+Course: Artificial Intelligence
+Project 4 - Basic OCR
